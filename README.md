@@ -32,9 +32,9 @@ Data drift detection and monitoring platform for ML systems.
 Predicts 90-day e-commerce customer churn and future customer value using leakage-aware features and chronological evaluation. Includes interpretable baselines, LightGBM, model explanations, experiment tracking, and a Dockerized FastAPI service with CI.
 `Python` `LightGBM` `FastAPI` `Docker` `GitHub Actions`
 
-### [Vehicle Sales Dashboard](https://github.com/DevanshPandey1308/Vehicle_Sales_Dashboard)
-Power BI dashboard covering revenue, top products, customer trends, and regional performance.
-`Power BI`
+### [DocDrift](https://github.com/DevanshPandey1308/DocDrift)
+GitHub App that checks documentation claims against code on every pull request. It verifies claims with deterministic AST analysis, uses grounded and citation-validated LLM reasoning only where static evidence is ambiguous, and proposes verified, minimal fixes as one-click suggestions. Includes HMAC-verified webhooks, an ARQ and Redis worker, Check Run reporting, and a React and TypeScript dashboard.
+`Python` `FastAPI` `PostgreSQL` `Redis` `React` `TypeScript`
 
 *I also keep small Python automation projects, such as [rain alerts](https://github.com/DevanshPandey1308/rain_alert_system) and [stock news alerts](https://github.com/DevanshPandey1308/stock_news_analysis), in my repositories.*
 
